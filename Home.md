@@ -2,11 +2,11 @@
 
 This is a library containing collection of routines that have been developed to assist climate data rescuers in historical units conversions.
 
-Getting started
+**Getting started**
 
-Python is required. The original fortran format for these routines can be found here.  And a perl implementation can be found here.
+Python is required. The original fortran format for these routines can be found [here](https://icoads.noaa.gov/software/lmrlib).  And a perl implementation can be found [here](https://github.com/oldweather/IMMA).
 
-Install the package
+**Install the package**
 
 git clone git://github.com/C3S-Data-Rescue-Lot1-WP3/CS3-DR-Unit_Conversions
 
